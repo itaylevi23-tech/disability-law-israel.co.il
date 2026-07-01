@@ -1,0 +1,44 @@
+{
+  "site_name": "disability-law-israel.co.il",
+  "site_title": "עו״ד איתי לוי - מומחה בדיני נכויות, נזיקין ודיני עבודה",
+  "seo_policy": {
+    "meta_tagging": {
+      "title_template": "{page_title} | עו״ד איתי לוי - דיני נכויות",
+      "description_length": "120-160 characters",
+      "keywords_strategy": "long-tail keywords in disability law, workers compensation, Bituach Leumi"
+    },
+    "url_structure": {
+      "language": "hebrew-slug",
+      "blog_pattern": "/blog/{hebrew-slug}/",
+      "article_pattern": "/blog/{hebrew-slug}-article/"
+    },
+    "content_guidelines": {
+      "article_length": "400-800 words",
+      "alternate_formats": "articles and posts (מאמרים ופוסטים) alternating weekly",
+      "target_audience": "Kiryat Shmona to Netanya region",
+      "language": "Hebrew - accessible, warm, professional",
+      "cta_required": true,
+      "cta_text": "צרו קשר עוד היום: 052-6260325 | itaylevi23@gmail.com",
+      "author": "עו״ד איתי לוי"
+    },
+    "on_page_seo": {
+      "h1_unique": true,
+      "meta_description_custom": true,
+      "alt_text_images": true,
+      "internal_linking": true,
+      "schema_org": "Article, LocalBusiness"
+    },
+    "sitemap": {
+      "format": "xml",
+      "frequency": "weekly update",
+      "priorities": {
+        "homepage": "1.0",
+        "blog_index": "0.8",
+        "articles": "0.7"
+      }
+    },
+    "current_rotation": "article",
+    "last_updated": "2026-07-01",
+    "articles_published": 1
+  }
+}

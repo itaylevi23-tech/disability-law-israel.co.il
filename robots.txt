@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /css/
+Disallow: /images/
+
+Sitemap: https://disability-law-israel.co.il/sitemap.xml
